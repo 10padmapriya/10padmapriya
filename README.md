@@ -43,34 +43,6 @@ flowchart LR
 
 </details>
 
-<!-- When the repo has code, wrap this image in <a href="https://github.com/10padmapriya/Visual-Search-Pipeline-model"> ... </a> -->
-<img src="assets/visual-search.svg" alt="Visual Search Pipeline" width="100%">
-
-<details>
-<summary><b>See the architecture</b></summary>
-
-```mermaid
-flowchart LR
-    A[44K images] --> B[CLIP ViT B/32 encoder]
-    B --> C[FAISS HNSW index]
-    Q[User query] --> E[CLIP encoder]
-    E --> C
-    C --> D[Top candidates]
-    D --> F[Cross encoder reranking]
-    F --> G[Streamlit results]
-```
-
-</details>
-
-<!-- When the repo is public, wrap this image in <a href="https://github.com/10padmapriya/REPO_NAME"> ... </a> -->
-<img src="assets/agentic-assistant.svg" alt="Agentic Churn Assistant" width="100%">
-
-<!-- When the repo is public, wrap this image in <a href="https://github.com/10padmapriya/REPO_NAME"> ... </a> -->
-<img src="assets/book-recommender.svg" alt="Book Recommendation System" width="100%">
-
-<!-- When the repo is public, wrap this image in <a href="https://github.com/10padmapriya/REPO_NAME"> ... </a> -->
-<img src="assets/dbo-package.svg" alt="Dung Beetle Optimization package" width="100%">
-
 ## More on my GitHub
 
 * [Customer Segmentation and Pricing Strategy](https://github.com/10padmapriya/Customer-Segmentation-Pricing-Strategy)
